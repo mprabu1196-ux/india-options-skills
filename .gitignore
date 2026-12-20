@@ -1,0 +1,5 @@
+# Your settings, trades and downloads stay on your computer.
+options-data/
+trader-in/
+__pycache__/
+*.pyc
